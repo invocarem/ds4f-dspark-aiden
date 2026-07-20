@@ -3,7 +3,7 @@
 **DeepSeek-V4-Flash-DSpark** on **2× DGX Spark** (TP=2 over RoCE).
 
 Recipe by [Aiden (aidendle94)](https://github.com/aidendle94) — upstream image
-`aidendle94/sparkrun-vllm-ds4-gb10:production-3.7`.
+`aidendle94/sparkrun-vllm-ds4-gb10:production-hybrid-1.1`.
 
 ---
 
@@ -20,7 +20,7 @@ Clone this repo on master and worker into the directory with same path on both.
 
 ```bash
 # 1. Clone the repo on BOTH nodes
-git clone <this-repo> ~/dockers/DS4F-DFlash-Aiden-3.7
+git clone <this-repo> ~/dockers/ds4f-dflash-aiden
 
 # 2. Configure (one file — edit everything here)
 cp .env.example .env
